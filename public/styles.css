@@ -1,0 +1,211 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('bk1.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 15px 0;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #00aaff;
+}
+
+/* Services Section */
+
+
+
+
+
+
+/* Services Heading */
+.services-heading {
+    font-size: 36px; /* Large font size for emphasis */
+    font-weight: bold;
+    color: #00aaff; /* Bright color for primary text */
+    text-transform: uppercase; /* Make it all caps for prominence */
+    letter-spacing: 2px; /* Add some spacing between letters */
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.services-heading span {
+    color: #333; /* Darker color for contrast */
+    background: #00aaff; /* Highlighted background for emphasis */
+    padding: 0 10px;
+    border-radius: 5px; /* Rounded background for the span */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    text-transform: none; /* Reset capitalization for the span */
+}
+
+.services-heading::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: #00aaff; /* Accent line under the heading */
+    border-radius: 2px;
+}
+
+.services {
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.8); /* Light background for the section */
+    border: 2px solid #00aaff; /* Blue border for emphasis */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    max-width: 90%;
+    margin: 20px auto;
+}
+
+.services-box {
+    padding: 20px;
+}
+
+.services-box h2 {
+    margin-bottom: 20px;
+    color: #333; /* Darker text for contrast */
+}
+
+/* Service Icons */
+
+
+
+.service-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.service-icons .icon {
+    background-color: #fff; /* White background for each service card */
+    border: 1px solid #ddd; /* Light border for the card */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for card */
+    padding: 15px;
+    text-align: center;
+    width: 150px; /* Set a uniform card size */
+    transition: transform 0.3s, box-shadow 0.3s; /* Add hover effects */
+}
+
+.service-icons .icon:hover {
+    transform: scale(1.05); /* Slight zoom on hover */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* Enhanced shadow on hover */
+}
+
+.service-icons .icon img {
+    max-width: 80px;
+    margin-bottom: 10px;
+    border-radius: 4px; /* Slightly rounded image corners */
+}
+
+.service-icons .icon p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 5px;
+}
+
+/* Popular Destinations */
+/* Popular Destinations Section */
+.popular-destinations {
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.8); /* Light background for contrast */
+    border: 2px solid #00aaff; /* Add a border */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+    max-width: 90%;
+    margin: 20px auto;
+}
+
+.popular-destinations h2 {
+    margin-bottom: 20px;
+    color: #333; /* Darker color for the heading */
+}
+
+.destinations {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.destinations .destination {
+    background-color: #fff; /* White background for individual cards */
+    border: 1px solid #ddd; /* Light gray border around cards */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Subtle card shadow */
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.destinations .destination:hover {
+    transform: scale(1.05); /* Slight zoom on hover */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* Enhanced shadow on hover */
+}
+
+.destinations .destination img {
+    width: 250px;
+    height: 150px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.destinations .destination p {
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.footer-container h3 {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #00aaff;
+    text-decoration: none;
+}
